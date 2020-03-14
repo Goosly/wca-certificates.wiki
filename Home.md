@@ -1,0 +1,16 @@
+[https://goosly.github.io/wca-certificates/](Wca-certificates) provides a simple way to generate podium and participation certificates for a competition using WCA Live. There are options for translating, customization the template and uploading your own background.
+
+***
+
+![Screenshot](https://raw.githubusercontent.com/Goosly/wca-certificates/master/src/screenshot/screenshot-for-wiki.png)
+
+***
+
+# How to
+
+The basic flow is very straight-forward:
+
+1. Enter the results of the **final** round of an event
+2. Synchronize in WCA Live
+3. Refresh results in wca-scorecards (1 in the screenshot)
+4. Select the events for which you want to print certificates
