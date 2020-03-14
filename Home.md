@@ -1,4 +1,4 @@
-[Wca-certificates](https://goosly.github.io/wca-certificates/) provides a simple way to generate podium and participation certificates for a competition using WCA Live. There are options for translating, customization the template and uploading your own background.
+[Wca-certificates](https://goosly.github.io/wca-certificates/) provides a simple way to generate podium and participation certificates for a competition using WCA Live. There are options for translating, customization of the template and uploading your own background.
 
 ***
 
