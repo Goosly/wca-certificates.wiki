@@ -13,4 +13,5 @@ The basic flow is very straight-forward:
 1. Enter the results of the **final** round of an event
 2. Synchronize in WCA Live
 3. Refresh results in wca-scorecards (1 in the screenshot)
-4. Select the events for which you want to print certificates
+4. Select the events for which you want to print certificates (2 in the screenshot)
+5. Download the generated pdf (3 in the screenshot)
